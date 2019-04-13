@@ -2,12 +2,24 @@
 The `BooleanConverter` class is used, mainly for readability reasons, to convert `SDL_bool` values to `bool` values and vice versa.
 
 ## Interface
-#### `static bool Convert(SDL_bool)`
+```c++
+static bool Convert(SDL_bool b)
+```
 Returns a `bool` that corresponds to the supplied `SDL_bool` value.
 
+| param | description |
+|------:|:------------|
+| b     | ...         |
+
 ***
-#### `static SDL_bool Convert(bool)`
+```c++
+static SDL_bool Convert(bool b)
+```
 Returns an `SDL_bool` that corresponds to the supplied `bool` value.
+
+| param | description |
+|------:|:------------|
+| b     | ...         |
 
 ## Code
 ```c++
@@ -21,6 +33,3 @@ void Foo() {
 }
 
 ```
-
-## Notes
-N/A
