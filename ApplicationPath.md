@@ -2,16 +2,27 @@
 The `ApplicationPath` class provides a way to obtain the file path of the application executable.
 
 ## Interface
-#### `ApplicationPath()`
+```c++
+ApplicationPath()
+```
 Basic constructor. Beware that creating an `ApplicationPath` instance may be quite expensive, so avoid to create too many local instances of this class.
 
 ***
-#### `const std::string GetAbsolutePath() const`
+```c++
+const std::string GetAbsolutePath() const
+```
 Returns the absolute path of the application executable.
 
-***
-#### `const std::string GetRelativePath(const std::string&) const`
+---
+
+```c++
+const std::string GetRelativePath(const std::string& path) const
+```
 Returns a complete file path based on the supplied relative path.
+
+| param         | description                                                   |
+|--------------:|:--------------------------------------------------------------|
+| path          | ...                                                           | 
 
 ## Code
 ```c++
