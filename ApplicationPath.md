@@ -38,6 +38,3 @@ void Foo() {
 }
 
 ```
-
-## Notes
-N/A
