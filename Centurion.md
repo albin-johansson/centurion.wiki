@@ -3,15 +3,22 @@ The `Centurion` class provides the initialization and deinitialization functiona
 
 ## Interface
 
-#### `static void Init()`
+```c++
+static void Init()
+```
 Initializes the library. This method __must__ be invoked before using any of the other components in the Centurion library.
 
 ***
-#### `static void Close()`
+
+```c++
+static void Close()
+```
 Deinitializes the library.
 
 ***
-#### `static bool IsInitialized()`
+```c++
+static bool IsInitialized()
+```
 Indicates whether the library has been initalized. Returns `true` if the library has been initialized, returns `false` otherwise.
 
 ## Code
@@ -31,6 +38,3 @@ int main(int argv, char** argc) {
   return 0;
 }
 ```
-
-## Notes
-...
