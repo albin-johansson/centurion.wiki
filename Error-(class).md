@@ -5,19 +5,22 @@ Header: [error.h](../../blob/master/include/error.h)
 ### Public API
 Returns a description of the last SDL error as a raw literal string.
 ```C++
-[[nodiscard]] static const char* descriptionf() noexcept
+[[nodiscard]] 
+static const char* descriptionf() noexcept
 ```
 ---
 
 Returns a description of the last SDL error as a string.
 ```C++
-[[nodiscard]] static std::string description() noexcept
+[[nodiscard]] 
+static std::string description() noexcept
 ```
 ---
 
 Returns a string that represents an error message. The returned string has the format "Error: ...", where ... is the description of the error.
 ```C++
-[[nodiscard]] static std::string msg() noexcept
+[[nodiscard]] 
+static std::string msg() noexcept
 ```
 ---
 
