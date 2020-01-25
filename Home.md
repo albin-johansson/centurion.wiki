@@ -11,7 +11,7 @@ This wiki purposefully mimics the format of the SDL2 wiki.
 | Topic                       | Header                                               |
 |:----------------------------|:-----------------------------------------------------|
 | Initialization and shutdown | [centurion.h](../../blob/master/include/centurion.h) |
-| Errors                      | [error.h](../../blob/master/include/error.h)         |
+| SDL errors                  | [error.h](../../blob/master/include/error.h)         |
 | Logging                     | [log.h](../../blob/master/include/log.h)             |
 
 ### Video
