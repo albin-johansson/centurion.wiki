@@ -139,6 +139,21 @@ operator SDL_MessageBoxColor() const noexcept;
 
 ### Examples
 ```C++ 
+#include "centurion.h"
+
+using namespace centurion;
+
+void foo() {
+  Window w;
+  Renderer r{w};
+
+  r.set_color(Colors::hot_pink);
+  r.clear();
+  
+  /* A bunch of cool rendering... */
+
+  r.present();
+}
 
 ```
 
