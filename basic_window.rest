@@ -80,7 +80,7 @@ Interface
   void minimize() noexcept;
   void restore() noexcept;
   void center() noexcept;
-  auto update_surface() noexcept -> bool;
+  auto update_surface() noexcept -> result;
 
   void set_decorated(bool decorated) noexcept;
   void set_resizable(bool resizable) noexcept;
@@ -96,10 +96,10 @@ Interface
   void set_height(int height) noexcept;
   void set_min_size(iarea size) noexcept;
   void set_max_size(iarea size) noexcept;
-  auto set_fullscreen(bool enabled) noexcept -> bool;
-  auto set_fullscreen_desktop(bool enabled) noexcept -> bool;
-  auto set_opacity(float opacity) noexcept -> bool;
-  auto set_brightness(float brightness) noexcept -> bool;
+  auto set_fullscreen(bool enabled) noexcept -> result;
+  auto set_fullscreen_desktop(bool enabled) noexcept -> result;
+  auto set_opacity(float opacity) noexcept -> result;
+  auto set_brightness(float brightness) noexcept -> result;
 
   auto position() const noexcept -> ipoint;
   auto x() const noexcept -> int;
