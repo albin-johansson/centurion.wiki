@@ -1,6 +1,3 @@
-FAQ
-===
-
 This document attempts to provide answers to some of the common questions and thoughts that you might have about the Centurion library.
 
 What versions of C++ can I use Centurion with?
