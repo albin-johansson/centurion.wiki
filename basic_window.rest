@@ -1,5 +1,3 @@
-basic_window
-============
 **THIS IS AN EXPERIMENTAL WIKI PAGE**
 
 Represents an operating system window. 
