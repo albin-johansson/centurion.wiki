@@ -1,6 +1,3 @@
-Primer
-======
-
 This page goes through important core concepts related to the Centurion API.
 
 Implementation details
