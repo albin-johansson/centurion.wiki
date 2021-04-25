@@ -7,3 +7,4 @@
 ## API
 
 * [`basic_window`](https://github.com/albin-johansson/centurion/wiki/basic_window)
+* [`basic_renderer`](https://github.com/albin-johansson/centurion/wiki/basic_renderer)
