@@ -127,35 +127,35 @@ Queries
 
 .. code:: C++
 
-  auto position() const noexcept -> ipoint;
-  auto x() const noexcept -> int;
-  auto y() const noexcept -> int;
-  auto size() const noexcept -> iarea;
-  auto width() const noexcept -> int;
-  auto height() const noexcept -> int;
-  auto min_size() const noexcept -> iarea;
-  auto max_size() const noexcept -> iarea;
-  auto flags() const noexcept -> u32;
-  auto check_flag(SDL_WindowFlags flag) const noexcept -> bool;
-  auto check_flag(window_flags flag) const noexcept -> bool;
-  auto has_input_focus() const noexcept -> bool;
-  auto has_mouse_focus() const noexcept -> bool;
-  auto is_borderless() const noexcept -> bool;
-  auto is_decorated() const noexcept -> bool;
-  auto is_resizable() const noexcept -> bool;
-  auto is_fullscreen() const noexcept -> bool;
-  auto is_fullscreen_desktop() const noexcept -> bool;  
-  auto is_visible() const noexcept -> bool;
-  auto is_opengl() const noexcept -> bool;
-  auto is_vulkan() const noexcept -> bool;
-  auto is_foreign() const noexcept -> bool;
-  auto is_capturing_mouse() const noexcept -> bool;
-  auto is_minimized() const noexcept -> bool;
-  auto is_maximized() const noexcept -> bool;
-  auto is_always_on_top() const noexcept -> bool;
+  [[nodiscard]] auto position() const noexcept -> ipoint;
+  [[nodiscard]] auto x() const noexcept -> int;
+  [[nodiscard]] auto y() const noexcept -> int;
+  [[nodiscard]] auto size() const noexcept -> iarea;
+  [[nodiscard]] auto width() const noexcept -> int;
+  [[nodiscard]] auto height() const noexcept -> int;
+  [[nodiscard]] auto min_size() const noexcept -> iarea;
+  [[nodiscard]] auto max_size() const noexcept -> iarea;
+  [[nodiscard]] auto flags() const noexcept -> u32;
+  [[nodiscard]] auto check_flag(SDL_WindowFlags flag) const noexcept -> bool;
+  [[nodiscard]] auto check_flag(window_flags flag) const noexcept -> bool;
+  [[nodiscard]] auto has_input_focus() const noexcept -> bool;
+  [[nodiscard]] auto has_mouse_focus() const noexcept -> bool;
+  [[nodiscard]] auto is_borderless() const noexcept -> bool;
+  [[nodiscard]] auto is_decorated() const noexcept -> bool;
+  [[nodiscard]] auto is_resizable() const noexcept -> bool;
+  [[nodiscard]] auto is_fullscreen() const noexcept -> bool;
+  [[nodiscard]] auto is_fullscreen_desktop() const noexcept -> bool;  
+  [[nodiscard]] auto is_visible() const noexcept -> bool;
+  [[nodiscard]] auto is_opengl() const noexcept -> bool;
+  [[nodiscard]] auto is_vulkan() const noexcept -> bool;
+  [[nodiscard]] auto is_foreign() const noexcept -> bool;
+  [[nodiscard]] auto is_capturing_mouse() const noexcept -> bool;
+  [[nodiscard]] auto is_minimized() const noexcept -> bool;
+  [[nodiscard]] auto is_maximized() const noexcept -> bool;
+  [[nodiscard]] auto is_always_on_top() const noexcept -> bool;
 
-  constexpr static auto default_size() noexcept -> iarea;
-  constexpr static auto default_flags() noexcept -> u32;
+  [[nodiscard]] constexpr static auto default_size() noexcept -> iarea;
+  [[nodiscard]] constexpr static auto default_flags() noexcept -> u32;
 
 ----
 
@@ -165,16 +165,16 @@ Related functions
 .. code:: C++
 
   template <typename T>
-  auto to_string(const basic_window<T>& window) -> std::string;
+  [[nodiscard]] auto to_string(const basic_window<T>& window) -> std::string;
 
-  auto get_window(u32 id) noexcept -> window_handle;
+  [[nodiscard]] auto get_window(u32 id) noexcept -> window_handle;
 
   template <typename T> 
-  auto get_renderer(const basic_window<T>& window) noexcept -> renderer_handle;
+  [[nodiscard]] auto get_renderer(const basic_window<T>& window) noexcept -> renderer_handle;
 
-  auto get_grabbed_window() noexcept -> window_handle;
-  auto mouse_focus_window() noexcept -> window_handle;
-  auto keyboard_focus_window() noexcept -> window_handle;
+  [[nodiscard]] auto get_grabbed_window() noexcept -> window_handle;
+  [[nodiscard]] auto mouse_focus_window() noexcept -> window_handle;
+  [[nodiscard]] auto keyboard_focus_window() noexcept -> window_handle;
 
 ----
 
