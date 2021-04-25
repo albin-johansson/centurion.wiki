@@ -307,7 +307,7 @@ Related functions
 .. code:: C++
 
   template <typename T> 
-  auto get_renderer(const basic_window<T>& window) noexcept -> renderer_handle;
+  [[nodiscard]] auto get_renderer(const basic_window<T>& window) noexcept -> renderer_handle;
   
 ----
 
