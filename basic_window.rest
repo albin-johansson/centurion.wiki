@@ -1,5 +1,3 @@
-**THIS IS AN EXPERIMENTAL WIKI PAGE**
-
 Represents an operating system window. 
 
 This class is a part of the owner/handle framework.
@@ -24,6 +22,8 @@ General information
  Namespace               ``cen``
  Since                   5.0.0
 ======================  =========================================
+
+----
 
 Member types
 ------------
@@ -56,21 +56,37 @@ Member types
     metal
   };
 
+----
+
 Interface 
 ---------
 
+Construction
+~~~~~~~~~~~~
+
 .. code:: C++
- 
+
   explicit basic_window(SDL_Window* window) noexcept(/*if not owner*/);
 
   // Owner constructors
+  template </*SFINAE*/>
   basic_window();
+ 
+  template </*SFINAE*/>
   explicit basic_window(not_null<czstring> title, iarea size = default_size(), u32 flags = default_flags());
+  
+  template </*SFINAE*/>
   explicit basic_window(const std::string& title, iarea size = default_size(), u32 flags = default_flags());
 
   // Handle constructors
+  template </*SFINAE*/>
   basic_window(const window& owner) noexcept; 
 
+Mutators
+~~~~~~~~
+
+.. code:: C++
+ 
   void show() noexcept;
   void hide() noexcept;
   void raise() noexcept;
@@ -79,6 +95,11 @@ Interface
   void restore() noexcept;
   void center() noexcept;
   auto update_surface() noexcept -> result;
+
+Setters
+~~~~~~~
+
+.. code:: C++
 
   void set_decorated(bool decorated) noexcept;
   void set_resizable(bool resizable) noexcept;
@@ -98,6 +119,13 @@ Interface
   auto set_fullscreen_desktop(bool enabled) noexcept -> result;
   auto set_opacity(float opacity) noexcept -> result;
   auto set_brightness(float brightness) noexcept -> result;
+
+  static auto set_capturing_mouse(bool capturingMouse) noexcept -> bool;
+
+Queries
+~~~~~~~
+
+.. code:: C++
 
   auto position() const noexcept -> ipoint;
   auto x() const noexcept -> int;
@@ -126,11 +154,10 @@ Interface
   auto is_maximized() const noexcept -> bool;
   auto is_always_on_top() const noexcept -> bool;
 
-  static auto set_capturing_mouse(bool capturingMouse) noexcept -> bool;
-
   constexpr static auto default_size() noexcept -> iarea;
   constexpr static auto default_flags() noexcept -> u32;
 
+----
 
 Related functions
 -----------------
@@ -148,6 +175,8 @@ Related functions
   auto get_grabbed_window() noexcept -> window_handle;
   auto mouse_focus_window() noexcept -> window_handle;
   auto keyboard_focus_window() noexcept -> window_handle;
+
+----
 
 Example
 -------
