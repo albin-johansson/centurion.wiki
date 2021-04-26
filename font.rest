@@ -1,5 +1,4 @@
-
-Definition: `font.hpp </albin-johansson/centurion/blob/main/src/centurion/video/font.hpp>`_
+Represents a TrueType font.
 
 General information
 -------------------
