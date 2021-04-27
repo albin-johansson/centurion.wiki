@@ -5,8 +5,6 @@ This class is a part of the owner/handle framework.
 * Owner: ``window``
 * Handle: ``window_handle``
 
-Definition: `window.hpp </albin-johansson/centurion/blob/main/src/centurion/video/window.hpp>`_
-
 General information
 -------------------
 
@@ -66,7 +64,7 @@ Construction
 
 .. code:: C++
 
-  explicit basic_window(SDL_Window* window) noexcept(/*if not owner*/);
+  explicit basic_window(maybe_owner<SDL_Window*> window) noexcept(/*if not owner*/);
 
   // Owner constructors
   template </*SFINAE*/>
@@ -169,6 +167,10 @@ Related functions
 
   [[nodiscard]] auto get_window(u32 id) noexcept -> window_handle;
 
+  [[nodiscard]] auto make_window_and_renderer(iarea size = window::default_size(),
+                                              u32 flags = window::default_flags()) 
+      -> std::pair<window, renderer>;
+
   template <typename T> 
   [[nodiscard]] auto get_renderer(const basic_window<T>& window) noexcept -> renderer_handle;
 
@@ -189,8 +191,7 @@ Example
   {
     cen::library centurion;
 
-    cen::window window{"Hello World!"};
-    cen::renderer renderer{window};
+    auto [window, renderer] = cen::make_window_and_renderer();
     cen::event event;
 
     window.show();  // Makes our window visible
