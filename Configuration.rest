@@ -1,0 +1,32 @@
+The library can be configured using the following macros. In general, these macros allow you to opt-out of certain features, rather than opt-in. All Centurion macros feature the ``CENTURION_`` prefix. Remember, you have to define the customization macros *before* you include the Centurion header.
+
+.. code:: C++
+
+  #define /*CENTURION_CONFIGURATION_MACRO*/
+  #include <centurion.hpp>
+
+  int main(int, char**)
+  {
+    cen::library centurion;
+    return 0;
+  }
+
+CENTURION_NO_PRAGMA_ONCE
+------------------------
+
+Define this macro to exclude the ``#pragma once`` in the Centurion header.
+
+CENTURION_NO_DEBUG_LOG_MACROS
+-----------------------------
+
+Define this macro to entirely exclude the debug-only logging macros, e.g. ``CENTURION_LOG_INFO``.
+
+CENTURION_NO_OPENGL
+-------------------
+
+Define this macro to exclude the OpenGL API.
+
+CENTURION_NO_VULKAN
+-------------------
+
+Define this macro to exclude the Vulkan API.
