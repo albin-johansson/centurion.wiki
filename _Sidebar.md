@@ -9,6 +9,10 @@
 
 * [Configuration](https://github.com/albin-johansson/centurion/wiki/Configuration)
 
+### Core
+
+* [Literals](https://github.com/albin-johansson/centurion/wiki/Literals)
+
 ### Video
 
 * [`basic_window`](https://github.com/albin-johansson/centurion/wiki/basic_window)
