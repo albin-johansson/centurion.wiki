@@ -7,6 +7,7 @@
 
 ## API
 
+* [Configuration](https://github.com/albin-johansson/centurion/wiki/Configuration)
 * [`basic_window`](https://github.com/albin-johansson/centurion/wiki/basic_window)
 * [`basic_renderer`](https://github.com/albin-johansson/centurion/wiki/basic_renderer)
 * [`event_dispatcher`](https://github.com/albin-johansson/centurion/wiki/event_dispatcher)
