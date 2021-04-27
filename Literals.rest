@@ -1,0 +1,40 @@
+The library provides several different literal operators, all located in the ``cen::literals`` namespace.
+
+============ =======================
+ Literal      Result
+------------ -----------------------
+ ``_u8``      ``u8``
+ ``_u16``     ``u16``
+ ``_u32``     ``u32``
+ ``_u64``     ``u64``
+ ``_i8``      ``i8``
+ ``_i16``     ``i16``
+ ``_i32``     ``i32``
+ ``_i64``     ``i64``
+ ``_ns``      ``nanoseconds<u32>``
+ ``_us``      ``microseconds<u32>``
+ ``_ms``      ``milliseconds<u32>``
+ ``_s``       ``seconds<u32>``
+ ``_uni``     ``unicode``
+============ =======================
+
+Example
+-------
+
+.. code:: C++
+
+  #include <centurion.hpp>
+
+  using namespace cen::literals;
+
+  void foo() 
+  {
+    constexpr auto color = cen::colors::coral.with_alpha(123_u8);  // Not necessary, but explicit
+
+    cen::thread::sleep(1337_ms);
+
+    // str == "→♥←☺"
+    const cen::unicode_string str = {0x2192_uni, 0x2665_uni, 0x2190_uni, 0x263A_uni};
+  }
+
+
