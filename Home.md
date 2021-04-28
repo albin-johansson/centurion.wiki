@@ -14,4 +14,4 @@ Centurion is written in modern C++17, which means that the API is much more expr
 
 ## Getting Started
 
-Hopefully, you’re at least a little bit interested in the library by know! If you have SDL2 installed, all you need to do is to download the ``centurion.hpp`` file in the ``include`` directory, which contains the entire Centurion library, and include it in your project!
+Hopefully, you’re at least a little bit interested in the library by now! If you have SDL2 installed, all you need to do is to download the ``centurion.hpp`` file in the ``include`` directory, which contains the entire Centurion library, and include it in your project!
