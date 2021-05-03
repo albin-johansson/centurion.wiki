@@ -1,31 +1,3 @@
-Represents an operating system window. 
-
-This class is a part of the owner/handle framework.
-
-* Owner: ``window``
-* Handle: ``window_handle``
-
-General information
--------------------
-
-======================  =========================================
-  Property               Value
-----------------------  -----------------------------------------
- Default constructible   Only ``window``
- Copyable                Only ``window_handle``
- Movable                 Both ``window`` and ``window_handle``
- Implicit conversions    None
- Explicit conversions    ``SDL_Window*``, ``const SDL_Window*``, ``bool`` (only ``window_handle``)
- Overloaded operators    ``<<``
- Namespace               ``cen``
- Since                   5.0.0
-======================  =========================================
-
-----
-
-Example
--------
-
 .. code:: C++
 
   #include <centurion.hpp>
