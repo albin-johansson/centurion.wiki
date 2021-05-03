@@ -1,31 +1,3 @@
-The ``basic_renderer`` class provides hardware-accelerated rendering for 2D graphics. See the ``basic_texture`` class for the hardware-accelerated pixel representation used for all non-primitive rendering functions. Rendering primitives such as points, rectangles, lines and circles are supported. Additionally, the owning version of this class provides support for translated rendering and font handling.
-
-This class is a part of the owner/handle framework.
-
-* Owner: ``renderer``
-* Handle: ``renderer_handle``
-
-General information
--------------------
-
-======================  =========================================
-  Property               Value
-----------------------  -----------------------------------------
- Default constructible   None
- Copyable                Only ``renderer_handle``
- Movable                 Both ``renderer`` and ``renderer_handle``
- Implicit conversions    None
- Explicit conversions    ``bool`` (only ``renderer_handle``)
- Overloaded operators    ``<<``
- Namespace               ``cen``
- Since                   5.0.0
-======================  =========================================
-
-----
-
-Example
--------
-
 .. code:: C++
 
   #include <centurion.hpp>
