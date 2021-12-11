@@ -10,6 +10,10 @@
 * [Configuration](https://github.com/albin-johansson/centurion/wiki/Configuration)
 * [Literals](https://github.com/albin-johansson/centurion/wiki/Literals)
 
+## Experimental (v7.0.0)
+
+* [Filesystem](https://github.com/albin-johansson/centurion/wiki/Filesystem)
+
 ## Examples
 
 * [`basic_window`](https://github.com/albin-johansson/centurion/wiki/basic_window)
