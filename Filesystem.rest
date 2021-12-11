@@ -1,6 +1,3 @@
-Filesystem API
---------------
-
 Header: `centurion/filesystem/file.hpp`
 
 Corresponding SDL wiki category: https://wiki.libsdl.org/CategoryIO
@@ -71,27 +68,27 @@ Write API
 
 .. code:: C++
 
-   File file{"foo", FileMode::Write};
-   if (file) {
-     /* The write functions always expect contiguous data! */
-     int data[] = {1, 2, 3};
-     file.Write(data);
+  File file{"foo", FileMode::Write};
+  if (file) {
+    /* The write functions always expect contiguous data! */
+    int data[] = {1, 2, 3};
+    file.Write(data);
 
-     /* Writes a single unsigned byte to the file */
-     file.WriteByte(0xF1);
+    /* Writes a single unsigned byte to the file */
+    file.WriteByte(0xF1);
 
-     /* Writes a native integer to the file as a little-endian value */
-     WriteNativeAsLittleEndian(42);
+    /* Writes a native integer to the file as a little-endian value */
+    WriteNativeAsLittleEndian(42);
 
-     /* Writes a native integer to the file as a big-endian value */
-     WriteNativeAsBigEndian(123);
-   }
-   else {
-     /* Something went wrong! */
-   }
+    /* Writes a native integer to the file as a big-endian value */
+    WriteNativeAsBigEndian(123);
+  }
+  else {
+    /* Something went wrong! */
+  }
 
 Read API
-~~~~~~~~~
+~~~~~~~~
 
 .. code:: C++
   
@@ -123,9 +120,9 @@ Read API
     const auto big32 = file.ReadBigEndianU32();
     const auto big64 = file.ReadBigEndianU64();
 
-   /* Image type indicators (requires SDL_image) */
-   const auto isPng = file.IsPNG();
-   const auto isJpg = file.IsJPG();
+    /* Image type indicators (requires SDL_image) */
+    const auto isPng = file.IsPNG();
+    const auto isJpg = file.IsJPG();
   }
   else {
     /* Something went wrong! */
