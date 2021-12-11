@@ -11,7 +11,6 @@ Synopsis
 Covers different SDL_RWops types identifiers, see ``SDL_RWOPS_x`` macro constants.
 
 .. csv-table::
-  :widths: auto
   :align: left
 
   "SDL type", "N/A"
@@ -25,7 +24,6 @@ Covers different SDL_RWops types identifiers, see ``SDL_RWOPS_x`` macro constant
 Provides enumerators that correspond to SDL file mode strings, such as ``"r"`` and ``"rb"``.
 
 .. csv-table::
-  :widths: auto
   :align: left
 
   "SDL type", "N/A"
@@ -39,7 +37,6 @@ Provides enumerators that correspond to SDL file mode strings, such as ``"r"`` a
 Covers different SDL_RWops seek mode identifiers, see ``RW_SEEK_x`` macro constants.
 
 .. csv-table::
-  :widths: auto
   :align: left
 
   "SDL type", "N/A"
@@ -57,7 +54,6 @@ This class differs slightly from other library types in that it is owning, but i
 Make sure to check the validity of ``File`` instances after construction.
 
 .. csv-table::
-  :widths: auto
   :align: left
 
   "SDL type", "N/A"
