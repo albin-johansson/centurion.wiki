@@ -1,0 +1,132 @@
+Filesystem API
+--------------
+
+Header: `centurion/filesystem/file.hpp`
+
+Corresponding SDL wiki category: https://wiki.libsdl.org/CategoryIO
+
+Synopsis
+========
+
+``FileType`` (Enum)
+~~~~~~~~~~~~~~~~~~~
+
+Covers different SDL_RWops types identifiers, see ``SDL_RWOPS_x`` macro constants.
+
+.. csv-table::
+  :widths: auto
+  :align: left
+
+  "SDL type", "N/A"
+  "Since", "5.3.0"
+
+****
+
+``FileMode`` (Enum)
+~~~~~~~~~~~~~~~~~~~
+
+Provides enumerators that correspond to SDL file mode strings, such as ``"r"`` and ``"rb"``.
+
+.. csv-table::
+  :widths: auto
+  :align: left
+
+  "SDL type", "N/A"
+  "Since", "5.3.0"
+
+****
+
+``SeekMode`` (Enum)
+~~~~~~~~~~~~~~~~~~~
+
+Covers different SDL_RWops seek mode identifiers, see ``RW_SEEK_x`` macro constants.
+
+.. csv-table::
+  :widths: auto
+  :align: left
+
+  "SDL type", "N/A"
+  "Since", "5.3.0"
+
+****
+
+``File`` (Class)
+~~~~~~~~~~~~~~~~
+
+Represents a file context.
+
+This class differs slightly from other library types in that it is owning, but it does *not* throw if an error occurs during construction. The reason for this is that file operations are error-prone, so we want to avoid throwing a bunch of exceptions, for performance reasons.
+
+Make sure to check the validity of ``File`` instances after construction.
+
+.. csv-table::
+  :widths: auto
+  :align: left
+
+  "SDL type", "N/A"
+  "Since", "5.3.0"
+
+Write API
+~~~~~~~~~
+
+.. code:: C++
+
+   File file{"foo", FileMode::Write};
+   if (file) {
+     /* The write functions always expect contiguous data! */
+     int data[] = {1, 2, 3};
+     file.Write(data);
+
+     /* Writes a single unsigned byte to the file */
+     file.WriteByte(0xF1);
+
+     /* Writes a native integer to the file as a little-endian value */
+     WriteNativeAsLittleEndian(42);
+
+     /* Writes a native integer to the file as a big-endian value */
+     WriteNativeAsBigEndian(123);
+   }
+   else {
+     /* Something went wrong! */
+   }
+
+Read API
+~~~~~~~~~
+
+.. code:: C++
+  
+  File file{"foo", FileMode::ReadExisting};
+  if (file) {
+    /* Reads data from the file into an array  */
+    int arr[3] {};
+    file.ReadTo(arr, 3);
+
+    /* It is possible to read to containers, but they must be contiguous! */
+    std::vector<int> vec;
+    vec.reserve(10);
+
+    file.ReadTo(vec);
+
+    /* Reads a single object from the file (only works with default-constructible types) */
+    const auto obj = file.Read<int>();
+
+    /* Reads a single byte from the file */
+    const auto byte = file.ReadByte();
+
+    /* Read little-endian integers from the file as native integer values */
+    const auto little16 = file.ReadLittleEndianU16();
+    const auto little32 = file.ReadLittleEndianU32();
+    const auto little64 = file.ReadLittleEndianU64();
+
+    /* Read big-endian integers from the file as native integer values */
+    const auto big16 = file.ReadBigEndianU16();
+    const auto big32 = file.ReadBigEndianU32();
+    const auto big64 = file.ReadBigEndianU64();
+
+   /* Image type indicators (requires SDL_image) */
+   const auto isPng = file.IsPNG();
+   const auto isJpg = file.IsJPG();
+  }
+  else {
+    /* Something went wrong! */
+  }
