@@ -13,6 +13,7 @@
 ## Experimental (v7.0.0)
 
 * [Filesystem](https://github.com/albin-johansson/centurion/wiki/Filesystem)
+* [Music](https://github.com/albin-johansson/centurion/wiki/Music)
 
 ## Examples
 
