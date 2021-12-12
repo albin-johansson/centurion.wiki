@@ -14,6 +14,7 @@
 
 * [Filesystem](https://github.com/albin-johansson/centurion/wiki/Filesystem)
 * [Music](https://github.com/albin-johansson/centurion/wiki/Music)
+* [Sound effects](https://github.com/albin-johansson/centurion/wiki/pages/SoundEffect)
 
 ## Examples
 
