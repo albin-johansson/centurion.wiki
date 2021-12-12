@@ -12,7 +12,7 @@
 
 ## Experimental (v7.0.0)
 
-* [Initialization](Initialization)
+* [Initialization](https://github.com/albin-johansson/centurion/wiki/Initialization)
 * [Filesystem](https://github.com/albin-johansson/centurion/wiki/Filesystem)
 * [Music](https://github.com/albin-johansson/centurion/wiki/Music)
 * [Sound effects](https://github.com/albin-johansson/centurion/wiki/SoundEffect)
