@@ -33,12 +33,20 @@ Define this macro to exclude the Vulkan API.
 
 CENTURION_NO_SDL_TTF
 --------------------
+
 Removes all library components that rely on SDL2_ttf, e.g. ``font`` and ``font_cache``.
 
 CENTURION_NO_SDL_IMAGE
 ----------------------
+
 Removes all library components that rely on SDL2_image.
 
 CENTURION_NO_SDL_MIXER
 ----------------------
+
 Removes all library components that rely of SDL2_mixer, e.g. ``sound_effect`` and ``music``.
+
+CENTURION_NO_SDL_NAMESPACE_ALIAS
+--------------------------------
+
+Removes the ``SDL`` namespace alias for ``cen``.
